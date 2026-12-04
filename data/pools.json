@@ -567,5 +567,26 @@
     "telefoon": "088 – 102 7100",
     "contactpagina": "https://www.ssc-ons.nl/contact/",
     "website": "https://www.ssc-ons.nl/"
+  },
+  {
+    "naam": "ITPlatformTwente",
+    "plaatsen": [
+      "enschede"
+    ],
+    "organisaties": [
+      "gemeente"
+    ],
+    "vakgebieden": [
+      "software",
+      "security"
+    ],
+    "omschrijving": "Regionaal samenwerkingsverband waarin gemeenen vanuit het principe van ‘Coalition of the Willing (CoW)’ digitale voorzieningen ontwikkelen, regisseren en vernieuwen. De deelnemers kunnen hierdoor maatschappelijke opgaven beter en effectiever uit te voeren en profiteren van een gezamenlijk netwerk, kennis, regie en innovatiekracht",
+    "expertise": "Publieke regisseur en verbinder, geen leverancier, op het gebied van Informatie Technologie (IT), Informatie Management (IM), cybersecurity en privacy",
+    "omvang": "Totaal > 300 medewerkers met wisselende inzet in 20 - 25 vaste en tijdelijke teams en in kenniskringen. Georganiseerd via regieorganisatie: programmabureau met 3 regisseurs, 15 gemeentelijke ambassadeurs en de gastheer-ondersteuning voor de bedrijfsvoering (piofjach-taken)",
+    "doelgroep": "Gemeenten in Twente\nBesluitvormend: directeuren/hoofden bedrijfsvoering en CIO’s in opdracht van de gemeentesecretarissen\nInhoudelijk: ambtenaren, met name op het gebied van IT, IM, cybersecurity- en Privacy",
+    "governance": "Samenwerkverband tussen gemeenten, veiligheidsregio en belastingkantoor.  Werken met 4 Gemeenschappelijke Regelingen; daarbinnen kunnen losse coalities worden gevormd. Onder de vlag van gemeente Enschede die ondersteuning op bedrijfsvoering verzorgt (gastheerconstructie)",
+    "financiering": "Interne verrekening. Vaste organisatiekosten op basis van inwoneraantal en een kostenverdeling per deelnemer aan een voorziening o.b.v. ‘CoW’",
+    "email": "team@itplatformtwente.nl",
+    "website": "https://www.linkedin.com/company/itplatformtwente/about/"
   }
 ]
