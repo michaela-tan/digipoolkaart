@@ -1,104 +1,119 @@
 {
   "plaatsen": [
     {
-      "id": "amersfoort",
       "naam": "Amersfoort",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.3878,52.1561]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.3878,52.1561]}",
+      "id": "amersfoort"
     },
     {
-      "id": "amsterdam",
       "naam": "Amsterdam",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.8936,52.3728]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.8936,52.3728]}",
+      "id": "amsterdam"
     },
     {
-      "id": "apeldoorn",
       "naam": "Apeldoorn",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.9699,52.2112]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.9699,52.2112]}",
+      "id": "apeldoorn"
     },
     {
-      "id": "assen",
       "naam": "Assen",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[6.5649,52.9925]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[6.5649,52.9925]}",
+      "id": "assen"
     },
     {
-      "id": "den-haag",
       "naam": "Den Haag",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.3113,52.0799]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.3113,52.0799]}",
+      "id": "den-haag"
     },
     {
-      "id": "eindhoven",
       "naam": "Eindhoven",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.4697,51.4416]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.4697,51.4416]}",
+      "id": "eindhoven"
     },
     {
-      "id": "enschede",
       "naam": "Enschede",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[6.8937,52.2215]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[6.8937,52.2215]}",
+      "id": "enschede"
     },
     {
-      "id": "etten-leur",
       "naam": "Etten-Leur",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.6356,51.5706]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.6356,51.5706]}",
+      "id": "etten-leur"
     },
     {
-      "id": "gouda",
       "naam": "Gouda",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.7104,52.0115]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.7104,52.0115]}",
+      "id": "gouda"
     },
     {
-      "id": "groningen",
       "naam": "Groningen",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[6.5665,53.2194]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[6.5665,53.2194]}",
+      "id": "groningen"
     },
     {
-      "id": "hoorn",
       "naam": "Hoorn",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.0597,52.6425]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.0597,52.6425]}",
+      "id": "hoorn"
     },
     {
-      "id": "oosterhout",
       "naam": "Oosterhout",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.8597,51.6453]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.8597,51.6453]}",
+      "id": "oosterhout"
     },
     {
-      "id": "rijswijk",
       "naam": "Rijswijk",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.3113,52.0799]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.3113,52.0799]}",
+      "id": "rijswijk"
     },
     {
-      "id": "roermond",
       "naam": "Roermond",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.987,51.1942]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.987,51.1942]}",
+      "id": "roermond"
     },
     {
-      "id": "soesterberg",
       "naam": "Soesterberg",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.2856,52.1186]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.2856,52.1186]}",
+      "id": "soesterberg"
     },
     {
-      "id": "utrecht",
       "naam": "Utrecht",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.1214,52.0907]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.1214,52.0907]}",
+      "id": "utrecht"
     },
     {
-      "id": "veenhuizen",
       "naam": "Veenhuizen",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[6.3956,53.0406]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[6.3956,53.0406]}",
+      "id": "veenhuizen"
     },
     {
-      "id": "winschoten",
       "naam": "Winschoten",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[7.0347,53.1436]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[7.0347,53.1436]}",
+      "id": "winschoten"
     },
     {
-      "id": "zevenbergen",
       "naam": "Zevenbergen",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.6056,51.6447]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.6056,51.6447]}",
+      "id": "zevenbergen"
     },
     {
-      "id": "zwolle",
       "naam": "Zwolle",
-      "locatie": "{\"type\":\"Point\",\"coordinates\":[6.083,52.5168]}"
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[6.083,52.5168]}",
+      "id": "zwolle"
+    },
+    {
+      "naam": "Almelo",
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[6.6575,52.3446]}",
+      "id": "68f95e2b-797e-42e1-816c-c0764245d3d5"
+    },
+    {
+      "naam": "Leeuwarden",
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[5.7919,53.2006]}",
+      "id": "104bdaa7-8f4d-4704-bfbd-a267104addc3"
+    },
+    {
+      "naam": "Breda",
+      "locatie": "{\"type\":\"Point\",\"coordinates\":[4.776,51.5888]}",
+      "id": "f667c9df-1caf-4726-8c61-0732046a6c59"
     }
   ]
 }
