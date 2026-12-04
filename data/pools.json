@@ -344,30 +344,6 @@
     "website": "https://www.odc-noord.nl/diensten"
   },
   {
-    "naam": "IT Platform Twente",
-    "organisatie": "Samenwerkingsverband van gemeenten in Twente",
-    "plaatsen": [
-      "enschede"
-    ],
-    "organisaties": [
-      "gemeente"
-    ],
-    "vakgebieden": [
-      "security",
-      "data",
-      "ai",
-      "beheer"
-    ],
-    "omschrijving": "Gezamenlijk IT-samenwerkingsverband voor en door gemeentelijke organisaties en gemeenschappelijke regelingen in de regio Twente. Bundelt ICT-activiteiten van 12 gemeenten en 3 gemeenschappelijke regelingen (waaronder de Veiligheidsregio Twente) om slimmer, transparanter en kostenefficiënter te werken.",
-    "expertise": "Informatiebeveiliging, privacy, AI-geletterdheid, datakwaliteit en de migratie van applicaties naar landelijke infrastructuren",
-    "omvang": "10 medewerkers",
-    "doelgroep": "Gemeenten in Twente",
-    "governance": "Samenwerkingsverband tussen gemeenten, veiligheidsregio en belastingkantoor. Medewerkers voeren vanuit verschillende overheidsorganisaties projecten uit bij aangesloten organisaties in Twente. Werkt met 4 gemeenschappelijke regelingen; daarbinnen kunnen losse coalities worden gevormd. Onder de vlag van de gemeente Enschede (gastheerconstructie)",
-    "financiering": "Kosten worden doorberekend aan de interne klanten die diensten afnemen",
-    "email": "team@itplatformtwente.nl",
-    "website": "https://www.linkedin.com/company/itplatformtwente/about/"
-  },
-  {
     "naam": "BRIT (Brabant IT)",
     "organisatie": "Provincie Noord-Brabant en gemeenten Oss, Eindhoven en Helmond",
     "plaatsen": [
