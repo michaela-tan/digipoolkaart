@@ -72,7 +72,9 @@
     "naam": "Rijks I-Traineeship",
     "organisatie": "Rijksorganisatie ODI, ministerie van BZK",
     "plaatsen": [
-      "den-haag"
+      "den-haag",
+      "assen",
+      "utrecht"
     ],
     "organisaties": [
       "rijksoverheid"
@@ -82,10 +84,10 @@
       "security",
       "software"
     ],
-    "omschrijving": "Pool van afgestudeerd I-talent. Startende professionals voeren in 2 jaar tijd 3 opdrachten uit van 8 maanden bij verschillende rijksorganisaties.",
+    "omschrijving": "Pool van afgestudeerd I-talent. Levert directe I-capaciteit, investeert in de ontwikkeling van I-talent én draagt bij aan de digitale transformatie binnen het Rijk. Startende professionals voeren in 2 jaar tijd 3 opdrachten uit van 8 maanden bij verschillende rijksorganisaties. Dit brengt nieuw I-talent binnen bij de Rijksoverheid en stimuleert kennisdeling en samenwerking tussen organisaties met de trainee als bruggenbouwer.",
     "expertise": "Overheidsmedewerkers in 3 tracks: ICT, Data of Cyber Security",
-    "omvang": "150 trainees per 2 jaar (elk jaar starten 75 nieuwe trainees)",
-    "doelgroep": "Rijksorganisaties binnen heel Nederland",
+    "omvang": "150 trainees per 2 jaar (elk jaar starten 75 nieuwe trainees)\nTalentpool: 85% van de I-trainees blijft na afronding van het traineeship bij de Rijksoverheid in dienst.",
+    "doelgroep": "Rijksorganisaties en soms ZBO's",
     "governance": "Onderdeel van Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI), onderdeel van het ministerie van BZK",
     "financiering": "Opdrachten worden uitgevoerd op basis van offertes/tarieven",
     "email": "rijksitraineeship@rijksoverheid.nl",
