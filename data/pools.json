@@ -48,27 +48,6 @@
     "website": "https://www.rijksorganisatieodi.nl/i-interim-rijk/onze-diensten"
   },
   {
-    "naam": "CIO Flex",
-    "organisatie": "Rijksorganisatie ODI, ministerie van BZK",
-    "plaatsen": [
-      "den-haag"
-    ],
-    "organisaties": [
-      "rijksoverheid"
-    ],
-    "vakgebieden": [
-      "informatie"
-    ],
-    "omschrijving": "Netwerk van creatieve I-adviseurs die CIO-offices helpen met het bedenken van I-oplossingen en de implementatie daarvan.",
-    "expertise": "Informatievoorziening (IV), informatietechnologie (ICT) en digitale transformatie",
-    "omvang": "25 fte",
-    "doelgroep": "CIO-offices binnen het Rijk",
-    "governance": "Onderdeel van Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI), onderdeel van het ministerie van BZK",
-    "financiering": "Opdrachten in het kader van de kaderstellende rol van de CIO Rijk: budgetgefinancierd. I-advies: op basis van offertes/tarieven",
-    "email": "CIO-flexpool@rijksoverheid.nl",
-    "website": "https://www.rijksorganisatieodi.nl/i-interim-rijk/onze-diensten/overzicht-diensten-en-producten/cio-flex"
-  },
-  {
     "naam": "Rijks I-Traineeship",
     "organisatie": "Rijksorganisatie ODI, ministerie van BZK",
     "plaatsen": [
